@@ -1,0 +1,35 @@
+properties:
+  file.name:
+    displayName: Term
+views:
+  - type: list
+    name: Chapter 1
+    filters:
+      and:
+        - file.hasTag("ch1")
+  - type: list
+    name: Chapter 2
+    filters:
+      and:
+        - file.hasTag("ch2")
+  - type: list
+    name: Chapter 3
+    filters:
+      and:
+        - file.hasTag("ch3")
+  - type: list
+    name: Chapter 4
+    filters:
+      and:
+        - file.hasTag("ch4")
+    indentProperties: false
+  - type: list
+    name: Chapter 5
+    filters:
+      and:
+        - file.hasTag("ch5")
+        - file.inFolder("Key Terms")
+    sort:
+      - property: file.name
+        direction: ASC
+    indentProperties: true

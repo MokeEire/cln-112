@@ -1,0 +1,249 @@
+{
+  "main": {
+    "id": "8eb50a74534cbed1",
+    "type": "split",
+    "children": [
+      {
+        "id": "0fc7951db7f7efdf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b157691a6b832ad",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Chapters/1. Keeping Food Safe.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1. Keeping Food Safe"
+            }
+          },
+          {
+            "id": "9e89c831c825bce6",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.11.5"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.11.5"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fdffc94da21f43e1",
+    "type": "split",
+    "children": [
+      {
+        "id": "ffe24d718dee1057",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "56a814c02b4e2983",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a90ae8762e663b85",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4e0f502d14a08cfe",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8b05a35171c81db6",
+    "type": "split",
+    "children": [
+      {
+        "id": "4728290d5bb7e970",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c53898cd6a13021c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Chapters/6. The Flow of Food - Purchasing and Receiving.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 6. The Flow of Food - Purchasing and Receiving"
+            }
+          },
+          {
+            "id": "8fccee17672f61d1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Chapters/6. The Flow of Food - Purchasing and Receiving.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 6. The Flow of Food - Purchasing and Receiving"
+            }
+          },
+          {
+            "id": "69fb1b5cadba2db8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "dc3fac58be0deec7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c52b3c7f5ff71304",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Chapters/6. The Flow of Food - Purchasing and Receiving.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 6. The Flow of Food - Purchasing and Receiving"
+            }
+          },
+          {
+            "id": "3201aeaebbcb27a8",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "3b157691a6b832ad",
+  "lastOpenFiles": [
+    "Chapters/2. Understanding the Microworld.md",
+    "Chapters/3. Contamination, Food Allergens, & Foodborne Illness.md",
+    "Chapters/9. The Flow of Food - Service.md",
+    "Chapters/6. The Flow of Food - Purchasing and Receiving.md",
+    "Foodborne Pathogens/Big Six.md",
+    "Foodborne Pathogens/Staphylococcus aureus.md",
+    "Chapters/5. The Flow of Food - An Introduction.md",
+    "Chapters/15. Staff Food Safety Training.md",
+    "Chapters/14. Food Safety Regulations and Standards.md",
+    "Chapters/13. Integrated Pest Management.md",
+    "Chapters/12. Cleaning and Sanitizing.md",
+    "Chapters/11. Safe Facilities and Equipment.md",
+    "Chapters/10. Food Safety Management Systems.md",
+    "Chapters/8. The Flow of Food - Preparation.md",
+    "Chapters/7. The Flow of Food - Storage.md",
+    "Chapters/4. The Safe Food Handler.md",
+    "Foodborne Pathogens/Cyclospora cayetanensis.md",
+    "Foodborne Pathogens/Norovirus gastroenteritis.md",
+    "Foodborne Pathogens/Giardia duodenalis.md",
+    "Food/Seafood.md",
+    "Foodborne Pathogens/Cryptosporidium parvum.md",
+    "Foodborne Pathogens/Vibrio vulnificus and Vibrio parahaemolyticus.md",
+    "Foodborne Pathogens/Hepatitus A.md",
+    "Foodborne Pathogens/Shigella spp..md",
+    "Key Terms/Yeast.md",
+    "Food/Fish.md",
+    "Chapters",
+    "Images/temp-danger-zone.png",
+    "Images",
+    "New folder",
+    "Key Terms.base",
+    "Untitled.base",
+    "Safety Practices",
+    "Templates",
+    "Foodborne Pathogens",
+    "Food",
+    "Key Terms"
+  ]
+}
